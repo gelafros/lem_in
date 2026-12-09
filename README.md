@@ -2,9 +2,12 @@
 
 [![Go](https://img.shields.io/badge/Go-1.22+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![CI](https://github.com/gelafros/lem_in/actions/workflows/ci.yml/badge.svg)](https://github.com/gelafros/lem_in/actions/workflows/ci.yml)
+[![Live 3D Demo](https://img.shields.io/badge/Demo-3D_Visualizer-22c55e?logo=githubpages&logoColor=white)](https://gelafros.github.io/lem_in/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A graph pathfinding engine and turn-based discrete simulator written in **Go (zero external dependencies)** that routes $N$ ants from a `##start` room to an `##end` room across an undirected tunnel network in the **minimum number of turns**, without ever exceeding room or tunnel capacity constraints. Includes an interactive **3D WebGL (Three.js) Visualizer**.
+
+**[Launch the live 3D Visualizer in your browser →](https://gelafros.github.io/lem_in/)**
 
 ---
 

@@ -10,6 +10,12 @@
   <header><h1>lem-in <span>3D colony viewer</span></h1></header>
   <main>
     <aside class="panel">
+      <div class="presets" role="group" aria-label="Sample colonies">
+        <span class="presets-label">Samples:</span>
+        <button type="button" class="preset-btn active" data-preset="multipath">Multi-Path</button>
+        <button type="button" class="preset-btn" data-preset="simple">Simple</button>
+        <button type="button" class="preset-btn" data-preset="parallel">Parallel</button>
+      </div>
       <label for="output">Paste complete lem-in output</label>
       <textarea id="output" spellcheck="false" placeholder="Map, blank line, then movement turns…"></textarea>
       <button id="load" type="button" class="primary">Load colony</button>

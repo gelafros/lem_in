@@ -7,6 +7,10 @@ h1 span { color: #72d6c9; font-size: 14px; font-weight: 500; margin-left: 8px; }
 /* Keep controls beside a scene that fills the remaining desktop viewport. */
 main { display: grid; grid-template-columns: minmax(280px, 360px) 1fr; height: calc(100vh - 64px); }
 .panel { padding: 20px; background: rgba(7, 17, 31, .88); border-right: 1px solid #27425e; overflow-y: auto; }
+.presets { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 12px; }
+.presets-label { font-size: 12px; font-weight: 700; color: #8fa8be; margin-right: 2px; }
+.preset-btn { padding: 5px 9px; font-size: 12px; }
+.preset-btn.active { border-color: #72d6c9; background: #1c3c5c; color: #93eadf; }
 label { display: flex; justify-content: space-between; margin: 0 0 8px; font-size: 13px; font-weight: 700; color: #b9cee2; }
 textarea { width: 100%; min-height: 250px; resize: vertical; padding: 12px; color: #dff7f3; background: #050c16; border: 1px solid #31516e; border-radius: 8px; font: 12px/1.45 ui-monospace, monospace; }
 textarea:focus, button:focus-visible, input:focus-visible { outline: 2px solid #49c9b8; outline-offset: 2px; }
